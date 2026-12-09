@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", "Noto Sans", sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #0f172a;
+}

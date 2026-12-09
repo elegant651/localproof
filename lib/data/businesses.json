@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "b0000001-0000-4000-8000-000000000001",
+    "name": "Gwangalli Ocean Catch",
+    "name_ko": "광안리 오션캐치",
+    "category": "seafood",
+    "area": "gwangalli",
+    "address": "123 Gwangan Beach-ro, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0101",
+    "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Local-favorite seafood restaurant facing Gwangan Bridge. Grilled fish, seafood stew, and seasonal hoe (sashimi) with English menus and harbor views.",
+      "ko": "광안대교가 보이는 로컬 맛집. 생선구이, 해물탕, 제철 회를 영어 메뉴와 함께 즐길 수 있습니다."
+    },
+    "short_descriptions": {
+      "en": "Harbor-view seafood restaurant with English menus near Gwangan Bridge."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 15000,
+      "price_max": 45000,
+      "business_hours": "11:00-22:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "모둠회", "name_en": "Assorted Sashimi Platter", "price": 35000 },
+      { "name": "해물탕", "name_en": "Spicy Seafood Stew", "price": 28000 },
+      { "name": "고등어구이 정식", "name_en": "Grilled Mackerel Set", "price": 15000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-20" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-20" },
+      { "field_name": "business_hours", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-15" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-28"
+  },
+  {
+    "id": "b0000002-0000-4000-8000-000000000002",
+    "name": "Millak Raw Fish Stall 12",
+    "name_ko": "민락회센터 12호",
+    "category": "seafood",
+    "area": "gwangalli",
+    "address": "Millak Raw Fish Center 2F, 33 Munsu-ro, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0102",
+    "image_url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Pick your live fish downstairs and eat upstairs. A classic Millak hoe-center experience; staff help tourists order in simple English.",
+      "ko": "1층에서 활어를 고르고 2층에서 먹는 민락회센터의 정석 코스. 간단한 영어로 주문을 도와줍니다."
+    },
+    "short_descriptions": {
+      "en": "Classic pick-your-fish hoe center next to Gwangalli Beach."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 20000,
+      "price_max": 60000,
+      "business_hours": "10:00-23:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "광어회", "name_en": "Flatfish Sashimi", "price": 30000 },
+      { "name": "우럭회", "name_en": "Rockfish Sashimi", "price": 30000 },
+      { "name": "매운탕", "name_en": "Spicy Fish Soup (from leftovers)", "price": 8000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-18" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-18" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-27"
+  },
+  {
+    "id": "b0000003-0000-4000-8000-000000000003",
+    "name": "Gwangalli Beach BBQ House",
+    "name_ko": "광안리 비치바베큐하우스",
+    "category": "bbq",
+    "area": "gwangalli",
+    "address": "45 Gwangan-ro 61beon-gil, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0103",
+    "image_url": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Affordable samgyeopsal and galbi a 5-minute walk from the beach. Picture menus, English instructions for first-time K-BBQ visitors.",
+      "ko": "해변에서 도보 5분, 가성비 좋은 삼겹살·갈비집. 처음 먹는 외국인을 위한 영어 설명 메뉴가 있습니다."
+    },
+    "short_descriptions": {
+      "en": "Affordable K-BBQ near the beach with picture menus."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko", "ja"],
+      "reservation_available": true,
+      "price_min": 12000,
+      "price_max": 25000,
+      "business_hours": "12:00-23:00",
+      "closed_days": "Mondays"
+    },
+    "menus": [
+      { "name": "삼겹살", "name_en": "Pork Belly (150g)", "price": 16000 },
+      { "name": "양념갈비", "name_en": "Marinated Galbi (150g)", "price": 19000 },
+      { "name": "된장찌개", "name_en": "Soybean Paste Stew", "price": 6000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-21" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-21" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-27"
+  },
+  {
+    "id": "b0000004-0000-4000-8000-000000000004",
+    "name": "Cafe Rooftop Gwangan",
+    "name_ko": "카페 루프탑 광안",
+    "category": "cafe",
+    "area": "gwangalli",
+    "address": "7F, 200 Gwangan Beach-ro, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0104",
+    "image_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Rooftop cafe with front-row views of Gwangan Bridge and the drone show. English menu, free wifi, laptop-friendly until 6pm.",
+      "ko": "광안대교 드론쇼를 정면으로 보는 루프탑 카페. 영어 메뉴, 무료 와이파이, 오후 6시까지 노트북 가능."
+    },
+    "short_descriptions": {
+      "en": "Rooftop cafe facing Gwangan Bridge and the drone show."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": false,
+      "price_min": 5500,
+      "price_max": 9000,
+      "business_hours": "10:00-24:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "아메리카노", "name_en": "Iced Americano", "price": 5500 },
+      { "name": "광안 소금라떼", "name_en": "Gwangan Salt Latte", "price": 7000 },
+      { "name": "수제 티라미수", "name_en": "Homemade Tiramisu", "price": 8500 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-10" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "UNVERIFIED", "verified_at": null }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-25"
+  },
+  {
+    "id": "b0000005-0000-4000-8000-000000000005",
+    "name": "Vinyl & Hops Craft Beer",
+    "name_ko": "바이닐앤홉스",
+    "category": "bar",
+    "area": "gwangalli",
+    "address": "18 Suyeong-ro 540beon-gil, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0105",
+    "image_url": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Craft beer pub with 12 rotating Korean microbrew taps and vinyl records. English-speaking staff, tourist-friendly tasting flights.",
+      "ko": "국내 수제맥주 12종을 즐길 수 있는 바이닐 펍. 영어가 가능한 스태프와 테이스팅 플라이트가 있습니다."
+    },
+    "short_descriptions": {
+      "en": "Craft beer pub with Korean microbrews and vinyl records."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 7000,
+      "price_max": 15000,
+      "business_hours": "17:00-02:00",
+      "closed_days": "Sundays"
+    },
+    "menus": [
+      { "name": "테이스팅 플라이트 4종", "name_en": "Tasting Flight (4 x 150ml)", "price": 15000 },
+      { "name": "수제 IPA", "name_en": "House IPA (473ml)", "price": 9000 },
+      { "name": "피쉬앤칩스", "name_en": "Fish & Chips", "price": 14000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-19" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-19" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-26"
+  },
+  {
+    "id": "b0000006-0000-4000-8000-000000000006",
+    "name": "Halmae Kalguksu",
+    "name_ko": "할매칼국수",
+    "category": "korean",
+    "area": "gwangalli",
+    "address": "9 Gwangan-ro 15beon-gil, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0106",
+    "image_url": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "30-year-old noodle house famous for anchovy-broth kalguksu. Cash-friendly, limited English — point-and-order picture menu available.",
+      "ko": "30년 전통 멸치육수 칼국수. 사진 메뉴로 주문 가능, 영어는 제한적."
+    },
+    "short_descriptions": {
+      "en": "30-year-old kalguksu noodle house with picture menus."
+    },
+    "attributes": {
+      "english_menu": false,
+      "foreign_card": false,
+      "tax_refund": false,
+      "supported_languages": ["ko"],
+      "reservation_available": false,
+      "price_min": 8000,
+      "price_max": 12000,
+      "business_hours": "10:30-20:00",
+      "closed_days": "Tuesdays"
+    },
+    "menus": [
+      { "name": "칼국수", "name_en": "Kalguksu Noodles", "price": 8000 },
+      { "name": "비빔칼국수", "name_en": "Spicy Mixed Noodles", "price": 9000 },
+      { "name": "만두", "name_en": "Steamed Dumplings (5pc)", "price": 6000 }
+    ],
+    "sources": [
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-12" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-24"
+  },
+  {
+    "id": "b0000007-0000-4000-8000-000000000007",
+    "name": "Gwangalli Night Food Alley",
+    "name_ko": "광안리 밤도깨비 먹자골목",
+    "category": "street-food",
+    "area": "gwangalli",
+    "address": "Gwangan Beach-ro Food Stall Row, Suyeong-gu, Busan",
+    "phone": null,
+    "image_url": "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Weekend night stalls along the beach: tteokbokki, Korean fried chicken cups, grilled scallops, and mango bingsu. Most stalls take cards.",
+      "ko": "주말 밤 해변 포장마차 거리. 떡볶이, 닭강정컵, 가리비구이, 망고빙수. 대부분 카드 결제 가능."
+    },
+    "short_descriptions": {
+      "en": "Weekend night food stalls along Gwangalli Beach."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": null,
+      "tax_refund": false,
+      "supported_languages": ["ko"],
+      "reservation_available": false,
+      "price_min": 4000,
+      "price_max": 15000,
+      "business_hours": "Fri-Sun 18:00-23:00",
+      "closed_days": "Weekdays"
+    },
+    "menus": [
+      { "name": "가리비구이", "name_en": "Grilled Scallops", "price": 12000 },
+      { "name": "닭강정컵", "name_en": "Fried Chicken Cup", "price": 8000 },
+      { "name": "망고빙수", "name_en": "Mango Bingsu", "price": 9000 }
+    ],
+    "sources": [
+      { "field_name": "business_hours", "source_type": "curated_seed", "verification_status": "UNVERIFIED", "verified_at": null }
+    ],
+    "verification_status": "UNVERIFIED",
+    "last_verified_at": null
+  },
+  {
+    "id": "b0000008-0000-4000-8000-000000000008",
+    "name": "Busan Eomuk Bakery",
+    "name_ko": "부산어묵베이커리",
+    "category": "korean",
+    "area": "gwangalli",
+    "address": "72 Gwangan-ro, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0108",
+    "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Bakery built around Busan eomuk (fish cake): eomuk croquettes, fish-cake pizza, and takeaway gift sets. Tax refund available.",
+      "ko": "부산 어묵을 테마로 한 베이커리. 어묵고로케, 어묵피자, 선물세트. 텍스리펀 가능."
+    },
+    "short_descriptions": {
+      "en": "Eomuk (fish cake) bakery with takeaway gift sets."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": true,
+      "supported_languages": ["en", "ko", "ja", "zh"],
+      "reservation_available": false,
+      "price_min": 3500,
+      "price_max": 20000,
+      "business_hours": "09:00-21:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "어묵고로케", "name_en": "Eomuk Croquette", "price": 4500 },
+      { "name": "어묵피자", "name_en": "Eomuk Pizza", "price": 12000 },
+      { "name": "선물세트", "name_en": "Gift Set", "price": 20000 }
+    ],
+    "sources": [
+      { "field_name": "tax_refund", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-16" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-16" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-26"
+  },
+  {
+    "id": "b0000009-0000-4000-8000-000000000009",
+    "name": "Sunset SUP Gwangalli",
+    "name_ko": "선셋SUP 광안리",
+    "category": "activity",
+    "area": "gwangalli",
+    "address": "Gwangalli Beach SUP Zone, Suyeong-gu, Busan",
+    "phone": "+82-51-555-0109",
+    "image_url": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Guided stand-up paddleboarding at sunset with Gwangan Bridge views. English-speaking instructors, wetsuits included, booking required.",
+      "ko": "광안대교를 보며 즐기는 선셋 패들보드. 영어 강사, 웻수트 포함, 예약 필수."
+    },
+    "short_descriptions": {
+      "en": "Sunset stand-up paddleboarding with bridge views."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 30000,
+      "price_max": 50000,
+      "business_hours": "09:00-19:00 (seasonal)",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "선셋 SUP 90분", "name_en": "Sunset SUP 90min", "price": 45000 },
+      { "name": "SUP 렌탈 60분", "name_en": "SUP Rental 60min", "price": 30000 }
+    ],
+    "sources": [
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-14" },
+      { "field_name": "supported_languages", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-14" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-25"
+  },
+  {
+    "id": "b0000010-0000-4000-8000-000000000010",
+    "name": "Gwangan Night Cruise",
+    "name_ko": "광안 나이트크루즈",
+    "category": "attraction",
+    "area": "gwangalli",
+    "address": "Suyeong Bay Yachting Center, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0110",
+    "image_url": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "60-minute night yacht cruise under the illuminated Gwangan Bridge. Multilingual audio guide (EN/JA/ZH), online booking recommended.",
+      "ko": "빛나는 광안대교 아래 60분 나이트 요트 크루즈. 영·일·중 오디오 가이드, 사전 예약 권장."
+    },
+    "short_descriptions": {
+      "en": "Night yacht cruise under illuminated Gwangan Bridge."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko", "ja", "zh"],
+      "reservation_available": true,
+      "price_min": 25000,
+      "price_max": 40000,
+      "business_hours": "19:00-22:30",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "야경 크루즈 성인", "name_en": "Night Cruise Adult", "price": 35000 },
+      { "name": "야경 크루즈 소인", "name_en": "Night Cruise Child", "price": 25000 }
+    ],
+    "sources": [
+      { "field_name": "supported_languages", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-17" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-17" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-27"
+  },
+  {
+    "id": "b0000011-0000-4000-8000-000000000011",
+    "name": "Jagalchi Outdoor Fish Grill",
+    "name_ko": "자갈치 야외생선구이",
+    "category": "seafood",
+    "area": "nampo",
+    "address": "Jagalchi Market Outdoor Stalls, 52 Jagalchihaean-ro, Jung-gu, Busan",
+    "phone": "+82-51-555-0111",
+    "image_url": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Grill-your-pick outdoor stalls at Jagalchi Market. Buy fish inside, grill outside. Tourist help desk with English support on weekends.",
+      "ko": "자갈치시장 야외 포장마차. 안에서 생선을 사서 밖에서 구워 먹는 방식. 주말 영어 안내 데스크 운영."
+    },
+    "short_descriptions": {
+      "en": "Buy-inside, grill-outside stalls at Jagalchi Market."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": false,
+      "price_min": 10000,
+      "price_max": 40000,
+      "business_hours": "09:00-22:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "생선구이 세트", "name_en": "Grilled Fish Set", "price": 20000 },
+      { "name": "조개구이", "name_en": "Grilled Shellfish", "price": 25000 },
+      { "name": "회덮밥", "name_en": "Hoe-deopbap (Sashimi Rice Bowl)", "price": 12000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-11" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "UNVERIFIED", "verified_at": null }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-24"
+  },
+  {
+    "id": "b0000012-0000-4000-8000-000000000012",
+    "name": "Nampo Classic Bibimbap",
+    "name_ko": "남포 클래식비빔밥",
+    "category": "korean",
+    "area": "nampo",
+    "address": "21 Nampo-gil 22beon-gil, Jung-gu, Busan",
+    "phone": "+82-51-555-0112",
+    "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Dolsot bibimbap specialist with vegetarian options clearly marked in English. Quick lunch spot near BIFF Square.",
+      "ko": "돌솥비빔밥 전문점. 채식 옵션 영어 표기. BIFF광장 근처 빠른 점심 맛집."
+    },
+    "short_descriptions": {
+      "en": "Dolsot bibimbap specialist near BIFF Square."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 9000,
+      "price_max": 15000,
+      "business_hours": "11:00-21:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "돌솥비빔밥", "name_en": "Dolsot Bibimbap", "price": 11000 },
+      { "name": "채식비빔밥", "name_en": "Vegetarian Bibimbap", "price": 12000 },
+      { "name": "육회비빔밥", "name_en": "Beef Tartare Bibimbap", "price": 15000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-20" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-20" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-26"
+  },
+  {
+    "id": "b0000013-0000-4000-8000-000000000013",
+    "name": "BIFF Ssiat Hotteok",
+    "name_ko": "BIFF 씨앗호떡",
+    "category": "street-food",
+    "area": "nampo",
+    "address": "BIFF Square Stall 3, Jung-gu, Busan",
+    "phone": null,
+    "image_url": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Busan's famous ssiat hotteok — sweet pancakes stuffed with seeds and nuts. Cash and cards accepted, long lines at lunch.",
+      "ko": "부산 명물 씨앗호떡. 현금·카드 모두 가능, 점심시간 줄이 깁니다."
+    },
+    "short_descriptions": {
+      "en": "Busan's famous seed-stuffed hotteok pancakes."
+    },
+    "attributes": {
+      "english_menu": false,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["ko"],
+      "reservation_available": false,
+      "price_min": 2000,
+      "price_max": 4000,
+      "business_hours": "10:00-21:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "씨앗호떡", "name_en": "Ssiat Hotteok", "price": 2500 },
+      { "name": "꿀호떡", "name_en": "Honey Hotteok", "price": 2000 }
+    ],
+    "sources": [
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-09" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-23"
+  },
+  {
+    "id": "b0000014-0000-4000-8000-000000000014",
+    "name": "Gukje Market Fabric & Finds",
+    "name_ko": "국제시장 원단과 소품",
+    "category": "market",
+    "area": "nampo",
+    "address": "Gukje Market 2-gil, Jung-gu, Busan",
+    "phone": "+82-51-555-0114",
+    "image_url": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Curated corner of Gukje Market for fabrics, hanbok accessories, and souvenirs. English price tags, tax refund on request.",
+      "ko": "국제시장 속 원단·한복소품·기념품 큐레이션 매장. 영어 가격표, 요청 시 텍스리펀."
+    },
+    "short_descriptions": {
+      "en": "Curated fabrics and souvenirs inside Gukje Market."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": true,
+      "supported_languages": ["en", "ko", "ja"],
+      "reservation_available": false,
+      "price_min": 5000,
+      "price_max": 80000,
+      "business_hours": "10:00-19:00",
+      "closed_days": "Sundays"
+    },
+    "menus": [
+      { "name": "한복 소품 세트", "name_en": "Hanbok Accessory Set", "price": 30000 },
+      { "name": "전통 손수건", "name_en": "Traditional Handkerchief", "price": 8000 }
+    ],
+    "sources": [
+      { "field_name": "tax_refund", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-13" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-13" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-25"
+  },
+  {
+    "id": "b0000015-0000-4000-8000-000000000015",
+    "name": "Nampo Retro Vinyl Cafe",
+    "name_ko": "남포레트로바이닐카페",
+    "category": "cafe",
+    "area": "nampo",
+    "address": "3F, 44 Namposu-ro, Jung-gu, Busan",
+    "phone": "+82-51-555-0115",
+    "image_url": "https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Retro vinyl cafe in a renovated 1970s building. Request songs from 2000+ LPs, English menu with dessert pairings.",
+      "ko": "1970년대 건물을 개조한 레트로 바이닐 카페. 2000장 LP 중 신청곡 가능, 영어 디저트 메뉴."
+    },
+    "short_descriptions": {
+      "en": "Retro vinyl cafe in a renovated 1970s building."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": false,
+      "price_min": 6000,
+      "price_max": 12000,
+      "business_hours": "11:00-23:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "핸드드립", "name_en": "Hand Drip Coffee", "price": 7000 },
+      { "name": "레트로 팥빙수", "name_en": "Retro Red-bean Bingsu", "price": 11000 },
+      { "name": "소금빵", "name_en": "Salt Butter Bread", "price": 4500 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-08" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-08" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-24"
+  },
+  {
+    "id": "b0000016-0000-4000-8000-000000000016",
+    "name": "Yongdusan Park & Busan Tower",
+    "name_ko": "용두산공원·부산타워",
+    "category": "attraction",
+    "area": "nampo",
+    "address": "37-55 Yongdusan-gil, Jung-gu, Busan",
+    "phone": "+82-51-555-0116",
+    "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Busan Tower observatory with panoramic harbor views. Multilingual signage and ticket kiosks (EN/JA/ZH), elevator access.",
+      "ko": "부산항 파노라마 전망의 부산타워. 영·일·중 무인 발권기, 엘리베이터 완비."
+    },
+    "short_descriptions": {
+      "en": "Busan Tower observatory with panoramic harbor views."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko", "ja", "zh"],
+      "reservation_available": true,
+      "price_min": 12000,
+      "price_max": 12000,
+      "business_hours": "10:00-22:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "전망대 입장권", "name_en": "Observatory Ticket", "price": 12000 }
+    ],
+    "sources": [
+      { "field_name": "supported_languages", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-07" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-07" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-23"
+  },
+  {
+    "id": "b0000017-0000-4000-8000-000000000017",
+    "name": "Nampo Underground Shopping",
+    "name_ko": "남포 지하상가",
+    "category": "shopping",
+    "area": "nampo",
+    "address": "Nampo Station Underground, Jung-gu, Busan",
+    "phone": "+82-51-555-0117",
+    "image_url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Underground arcade for K-fashion, cosmetics, and phone accessories at local prices. Most shops accept foreign cards.",
+      "ko": "K패션·화장품·폰 액세서리를 현지 가격에. 대부분 해외카드 가능."
+    },
+    "short_descriptions": {
+      "en": "Underground arcade for K-fashion and cosmetics."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": true,
+      "supported_languages": ["ko", "en"],
+      "reservation_available": false,
+      "price_min": 3000,
+      "price_max": 100000,
+      "business_hours": "10:00-22:00",
+      "closed_days": "None"
+    },
+    "menus": [],
+    "sources": [
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "UNVERIFIED", "verified_at": null }
+    ],
+    "verification_status": "UNVERIFIED",
+    "last_verified_at": null
+  },
+  {
+    "id": "b0000018-0000-4000-8000-000000000018",
+    "name": "Gamcheon Culture Shuttle Tour",
+    "name_ko": "감천문화마을 셔틀투어",
+    "category": "activity",
+    "area": "nampo",
+    "address": "Departs Nampo Station Exit 6, Jung-gu, Busan",
+    "phone": "+82-51-555-0118",
+    "image_url": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Half-day guided shuttle to Gamcheon Culture Village with an English-speaking guide. Includes map stamp tour and hanbok photo stop.",
+      "ko": "영어 가이드와 함께하는 감천문화마을 반일 셔틀투어. 스탬프투어·한복 포토 포함."
+    },
+    "short_descriptions": {
+      "en": "Guided half-day shuttle to Gamcheon Culture Village."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 35000,
+      "price_max": 55000,
+      "business_hours": "09:00-18:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "반일 투어", "name_en": "Half-day Tour", "price": 35000 },
+      { "name": "반일 투어 + 한복", "name_en": "Half-day Tour + Hanbok", "price": 55000 }
+    ],
+    "sources": [
+      { "field_name": "supported_languages", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-15" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-15" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-26"
+  },
+  {
+    "id": "b0000019-0000-4000-8000-000000000019",
+    "name": "Nampo 24h Dwaeji Gukbap",
+    "name_ko": "남포 24시 돼지국밥",
+    "category": "korean",
+    "area": "nampo",
+    "address": "12 Gudeok-ro 12beon-gil, Jung-gu, Busan",
+    "phone": "+82-51-555-0119",
+    "image_url": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Busan's iconic pork soup, served 24 hours. English picture menu and self-order kiosk with English mode.",
+      "ko": "부산 대표 돼지국밥 24시간 영업. 영어 그림 메뉴와 영어 지원 키오스크."
+    },
+    "short_descriptions": {
+      "en": "Busan's iconic pork soup, served 24 hours."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": false,
+      "price_min": 9500,
+      "price_max": 13000,
+      "business_hours": "00:00-24:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "돼지국밥", "name_en": "Dwaeji Gukbap (Pork Soup)", "price": 10000 },
+      { "name": "섞어국밥", "name_en": "Mixed Meat Soup", "price": 11000 },
+      { "name": "수육백반", "name_en": "Suyuk Set", "price": 13000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-19" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-19" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-27"
+  },
+  {
+    "id": "b0000020-0000-4000-8000-000000000020",
+    "name": "Jagalchi Rooftop Pocha",
+    "name_ko": "자갈치 루프탑포차",
+    "category": "bar",
+    "area": "nampo",
+    "address": "5F, 60 Jagalchihaean-ro, Jung-gu, Busan",
+    "phone": "+82-51-555-0120",
+    "image_url": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Rooftop pocha (tent bar) overlooking Jagalchi harbor. Soju cocktails, seafood anju, English menu; walk-ins welcome.",
+      "ko": "자갈치 항구가 보이는 루프탑 포차. 소주 칵테일·해물 안주, 영어 메뉴, 워크인 가능."
+    },
+    "short_descriptions": {
+      "en": "Rooftop pocha bar overlooking Jagalchi harbor."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": null,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 5000,
+      "price_max": 20000,
+      "business_hours": "18:00-02:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "소주 칵테일", "name_en": "Soju Cocktail", "price": 8000 },
+      { "name": "해물파전", "name_en": "Seafood Pancake", "price": 15000 },
+      { "name": "골뱅이무침", "name_en": "Spicy Sea Snails", "price": 18000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-06" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "UNVERIFIED", "verified_at": null }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-22"
+  },
+  {
+    "id": "b0000021-0000-4000-8000-000000000021",
+    "name": "Haeundae Mipo Clam BBQ",
+    "name_ko": "해운대 미포 조개구이",
+    "category": "seafood",
+    "area": "haeundae",
+    "address": "Mipo Seaside Walk, 140 Dalmaji-gil 62beon-gil, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0121",
+    "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Grilled clam BBQ on the Mipo seaside walk. English picture menu, cheese-topped scallops, ocean-view terrace seats.",
+      "ko": "미포 바닷가 산책로의 조개구이. 영어 그림 메뉴, 치즈 가리비, 오션뷰 테라스."
+    },
+    "short_descriptions": {
+      "en": "Grilled clam BBQ on the Mipo seaside walk."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 20000,
+      "price_max": 50000,
+      "business_hours": "12:00-23:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "조개구이 모둠", "name_en": "Assorted Grilled Clams", "price": 35000 },
+      { "name": "치즈 가리비", "name_en": "Cheese Scallops", "price": 20000 },
+      { "name": "새우구이", "name_en": "Grilled Shrimp", "price": 22000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-21" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-21" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-28"
+  },
+  {
+    "id": "b0000022-0000-4000-8000-000000000022",
+    "name": "Haeundae Hanwoo House",
+    "name_ko": "해운대 한우하우스",
+    "category": "bbq",
+    "area": "haeundae",
+    "address": "25 Haeundaehaebyeon-ro 277beon-gil, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0122",
+    "image_url": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Premium hanwoo beef BBQ with English-speaking grill staff who cook for you. Reservation recommended on weekends.",
+      "ko": "직원이 직접 구워주는 프리미엄 한우 바베큐. 영어 가능 직원, 주말 예약 권장."
+    },
+    "short_descriptions": {
+      "en": "Premium hanwoo BBQ with tableside grilling service."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko", "ja"],
+      "reservation_available": true,
+      "price_min": 35000,
+      "price_max": 90000,
+      "business_hours": "11:30-22:30",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "한우 등심", "name_en": "Hanwoo Sirloin (150g)", "price": 65000 },
+      { "name": "한우 갈비살", "name_en": "Hanwoo Galbisal (150g)", "price": 55000 },
+      { "name": "한우 육회", "name_en": "Hanwoo Tartare", "price": 35000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-22" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-22" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-28"
+  },
+  {
+    "id": "b0000023-0000-4000-8000-000000000023",
+    "name": "Dalmaji Hill Gallery Cafe",
+    "name_ko": "달맞이언덕 갤러리카페",
+    "category": "cafe",
+    "area": "haeundae",
+    "address": "168 Dalmaji-gil, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0123",
+    "image_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Gallery cafe on Dalmaji Hill with rotating local art and ocean-view windows. English menu, quiet workspace mornings.",
+      "ko": "달맞이언덕의 갤러리 카페. 지역 작가 전시, 오션뷰 창가석, 영어 메뉴."
+    },
+    "short_descriptions": {
+      "en": "Gallery cafe on Dalmaji Hill with ocean views."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": false,
+      "price_min": 6000,
+      "price_max": 13000,
+      "business_hours": "10:00-22:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "달맞이 라떼", "name_en": "Dalmaji Latte", "price": 7500 },
+      { "name": "유자차", "name_en": "Yuja Tea", "price": 7000 },
+      { "name": "당근케이크", "name_en": "Carrot Cake", "price": 8500 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-05" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-05" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-23"
+  },
+  {
+    "id": "b0000024-0000-4000-8000-000000000024",
+    "name": "Haeundae Blue Line Capsule",
+    "name_ko": "해운대 블루라인 스카이캡슐",
+    "category": "attraction",
+    "area": "haeundae",
+    "address": "Mipo Station, 13 Dalmaji-gil 62beon-gil, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0124",
+    "image_url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Colorful sky capsules gliding along the Haeundae coastline. Multilingual booking site (EN/JA/ZH); reserve days ahead for sunset slots.",
+      "ko": "해운대 해안을 달리는 알록달록 스카이캡슐. 영·일·중 예약 가능, 선셋 시간대는 조기 매진."
+    },
+    "short_descriptions": {
+      "en": "Sky capsules gliding along the Haeundae coastline."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko", "ja", "zh"],
+      "reservation_available": true,
+      "price_min": 30000,
+      "price_max": 50000,
+      "business_hours": "09:00-20:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "스카이캡슐 2인", "name_en": "Sky Capsule 2-person", "price": 35000 },
+      { "name": "스카이캡슐 4인", "name_en": "Sky Capsule 4-person", "price": 50000 }
+    ],
+    "sources": [
+      { "field_name": "supported_languages", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-04" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-04" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-22"
+  },
+  {
+    "id": "b0000025-0000-4000-8000-000000000025",
+    "name": "Songjeong Surf School",
+    "name_ko": "송정서핑스쿨",
+    "category": "activity",
+    "area": "haeundae",
+    "address": "Songjeong Beach Surf Zone, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0125",
+    "image_url": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Beginner surf lessons at gentle Songjeong Beach. English-speaking coaches, board rental included, wetsuits in all sizes.",
+      "ko": "파도가 잔잔한 송정해변 초보 서핑 강습. 영어 코치, 보드 렌탈 포함."
+    },
+    "short_descriptions": {
+      "en": "Beginner surf lessons at Songjeong Beach."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 40000,
+      "price_max": 70000,
+      "business_hours": "09:00-18:00 (seasonal)",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "입문 강습 2시간", "name_en": "Beginner Lesson 2h", "price": 60000 },
+      { "name": "보드 렌탈 종일", "name_en": "Board Rental Full-day", "price": 40000 }
+    ],
+    "sources": [
+      { "field_name": "supported_languages", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-16" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-16" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-25"
+  },
+  {
+    "id": "b0000026-0000-4000-8000-000000000026",
+    "name": "Haeundae Market Snack Crawl",
+    "name_ko": "해운대시장 먹거리투어",
+    "category": "market",
+    "area": "haeundae",
+    "address": "Haeundae Traditional Market, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0126",
+    "image_url": "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Self-guided snack crawl map of Haeundae Market: sundae, tteokgalbi skewers, honey yakgwa. Stall card acceptance varies.",
+      "ko": "해운대시장 먹거리 지도: 순대, 떡갈비꼬치, 꿀약과. 점포별 카드 가능 여부 상이."
+    },
+    "short_descriptions": {
+      "en": "Snack-crawl guide to Haeundae Traditional Market."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": null,
+      "tax_refund": false,
+      "supported_languages": ["ko"],
+      "reservation_available": false,
+      "price_min": 3000,
+      "price_max": 12000,
+      "business_hours": "09:00-21:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "떡갈비꼬치", "name_en": "Tteokgalbi Skewer", "price": 5000 },
+      { "name": "꿀약과", "name_en": "Honey Yakgwa", "price": 4000 }
+    ],
+    "sources": [
+      { "field_name": "business_hours", "source_type": "curated_seed", "verification_status": "UNVERIFIED", "verified_at": null }
+    ],
+    "verification_status": "UNVERIFIED",
+    "last_verified_at": null
+  },
+  {
+    "id": "b0000027-0000-4000-8000-000000000027",
+    "name": "Marine City Sky Lounge",
+    "name_ko": "마린시티 스카이라운지",
+    "category": "bar",
+    "area": "haeundae",
+    "address": "30F Panorama Tower, 29 Marine-city 2-ro, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0127",
+    "image_url": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "30th-floor cocktail lounge over Marine City. English cocktail menu, dress code smart-casual, reservations for window seats.",
+      "ko": "마린시티 30층 칵테일 라운지. 영어 메뉴, 스마트캐주얼 드레스코드, 창가석 예약."
+    },
+    "short_descriptions": {
+      "en": "30th-floor cocktail lounge over Marine City."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 15000,
+      "price_max": 35000,
+      "business_hours": "18:00-01:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "시그니처 마티니", "name_en": "Signature Martini", "price": 22000 },
+      { "name": "치즈 플래터", "name_en": "Cheese Platter", "price": 28000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-18" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-18" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-26"
+  },
+  {
+    "id": "b0000028-0000-4000-8000-000000000028",
+    "name": "Haeundae Seaside Spa Land",
+    "name_ko": "해운대 씨사이드 스파랜드",
+    "category": "activity",
+    "area": "haeundae",
+    "address": "35 Jungdong 2-ro, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0128",
+    "image_url": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Large jjimjilbang (Korean spa) with ocean-view saunas. English guide at entry, tattoo-friendly zones marked, open late.",
+      "ko": "오션뷰 사우나 대형 찜질방. 영어 안내, 타투 가능 구역 표시, 늦게까지 영업."
+    },
+    "short_descriptions": {
+      "en": "Ocean-view jjimjilbang (Korean spa), open late."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko", "ja"],
+      "reservation_available": false,
+      "price_min": 18000,
+      "price_max": 25000,
+      "business_hours": "06:00-24:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "사우나 입장", "name_en": "Spa Entry", "price": 20000 },
+      { "name": "사우나 + 찜질", "name_en": "Spa + Jjimjil", "price": 25000 }
+    ],
+    "sources": [
+      { "field_name": "supported_languages", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-03" },
+      { "field_name": "foreign_card", "source_type": "curated_seed", "verification_status": "VERIFIED", "verified_at": "2026-11-03" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-22"
+  },
+  {
+    "id": "b0000029-0000-4000-8000-000000000029",
+    "name": "Haeundae Souvenir Market",
+    "name_ko": "해운대 기념품마켓",
+    "category": "shopping",
+    "area": "haeundae",
+    "address": "Haeundae Beach Entrance Plaza, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0129",
+    "image_url": "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Beachfront souvenir shops: Busan magnets, K-snack gift boxes, hanbok miniatures. Tax refund and foreign cards widely accepted.",
+      "ko": "해변 앞 기념품 상점가. 부산 마그넷·K스낵 선물세트·한복 미니어처. 텍스리펀·해외카드 가능."
+    },
+    "short_descriptions": {
+      "en": "Beachfront souvenirs with tax refund."
+    },
+    "attributes": {
+      "english_menu": null,
+      "foreign_card": true,
+      "tax_refund": true,
+      "supported_languages": ["en", "ko", "ja", "zh"],
+      "reservation_available": false,
+      "price_min": 2000,
+      "price_max": 60000,
+      "business_hours": "10:00-22:00",
+      "closed_days": "None"
+    },
+    "menus": [],
+    "sources": [
+      { "field_name": "tax_refund", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-12" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-12" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-24"
+  },
+  {
+    "id": "b0000030-0000-4000-8000-000000000030",
+    "name": "Mipo Moon-view Hotpot",
+    "name_ko": "미포 달맞이샤브샤브",
+    "category": "korean",
+    "area": "haeundae",
+    "address": "88 Dalmaji-gil 117beon-gil, Haeundae-gu, Busan",
+    "phone": "+82-51-555-0130",
+    "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=60",
+    "descriptions": {
+      "en": "Shabu-shabu hotpot with Mipo moonrise views. English ordering guide, seafood and mushroom broth options.",
+      "ko": "미포 월출을 보며 즐기는 샤브샤브. 영어 주문 가이드, 해물·버섯 육수 선택."
+    },
+    "short_descriptions": {
+      "en": "Shabu-shabu hotpot with moonrise views over Mipo."
+    },
+    "attributes": {
+      "english_menu": true,
+      "foreign_card": true,
+      "tax_refund": false,
+      "supported_languages": ["en", "ko"],
+      "reservation_available": true,
+      "price_min": 18000,
+      "price_max": 32000,
+      "business_hours": "11:00-22:00",
+      "closed_days": "None"
+    },
+    "menus": [
+      { "name": "소고기 샤브", "name_en": "Beef Shabu Set", "price": 22000 },
+      { "name": "해물 샤브", "name_en": "Seafood Shabu Set", "price": 26000 },
+      { "name": "버섯 샤브", "name_en": "Mushroom Shabu Set", "price": 18000 }
+    ],
+    "sources": [
+      { "field_name": "english_menu", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-20" },
+      { "field_name": "foreign_card", "source_type": "merchant", "verification_status": "VERIFIED", "verified_at": "2026-11-20" }
+    ],
+    "verification_status": "VERIFIED",
+    "last_verified_at": "2026-11-27"
+  }
+]
